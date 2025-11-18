@@ -1,0 +1,5 @@
+Object.keys(c.functions);
+const c = await ethers.getContractAt("Roulette", "0x56A35D90424e61e1aC8d4cB613ABCC23747491Bf");
+Object.keys(c.functions);
+ct.keys(c.functions);
+const c = await ethers.getContractAt("Roulette", "0x56A35D90424e61e1aC8d4cB613ABCC23747491Bf");
